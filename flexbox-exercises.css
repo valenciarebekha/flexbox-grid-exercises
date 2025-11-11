@@ -1,0 +1,110 @@
+/*
+
+Properties to use:
+- display
+- flex-direction
+- justify-content
+- align-items
+- gap
+- order
+- flex-grow
+
+- padding
+
+*/
+
+/* Your code here... */
+
+
+/*flex basiscs -display flex*/
+#basics .content {
+    /*container*/
+    display: flex;
+    flex-direction: column;
+    /* makes box go under text */
+}
+
+#basics .example {
+    /* box items*/
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+
+}
+
+
+/* Alignment justify space-between */
+/* justify content: space-between; - aligns items along the main axis*/
+#alignment .content {
+    /*container uses ID=*/
+    display: flex;
+    justify-content: space-evenly;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+#alignment .justify-content {
+    /*box items*/
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+}
+
+/* align-items: center; - aligns items across the axis*/
+
+#alignment .align-items {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+}
+
+/* flex grow*/
+/*container*/
+#growing .content {
+    display: flex;
+    flex-direction: column;
+
+}
+
+/* container items */
+#growing .flex-grow {
+    display: flex;
+}
+
+#growing .grow-1 {
+    flex-grow: 1;
+}
+
+#growing .grow-2 {
+    flex-grow: 2;
+}
+
+#growing .grow-1 {
+    flex-grow: 1;
+}
+
+
+/* Reverse Items */
+
+
+#order .order {
+    display: flex;
+    gap: 10px;
+}
+
+.order-3 {
+    display: flex;
+    order: 2;
+}
+
+.order-2 {
+    display: flex;
+    order: -1;
+}
+
+.order-1 {
+    display: flex;
+    order: -1;
+}
